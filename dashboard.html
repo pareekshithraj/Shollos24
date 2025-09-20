@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Study Hub - Home</title>
+  <link rel="icon" type="image/x-icon" href="assets/Logo.png">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <div class="headlogo">
+    <span class="lightning">⚡</span>
+    <h2>SCHOOLS24</h2>
+    <span class="divider">|</span>
+    <span class="school-text">School</span>
+  </div>
+  <div class="datetime" id="datetime"></div>
+  <div class="header-right">
+    <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()">
+      <span class="theme-icon">🌙</span>
+    </button>
+    <a href="profile.html" class="StudentName" id="StudentName">
+      <span>Student's Name</span>
+      <img src="assets/icons/profile.png" alt="Student Profile">
+    </a>
+  </div>
+</header>
+
+<div class="main-container">
+  <!-- Left Sidebar - Subjects -->
+  <div class="left-sidebar">
+    <div class="subject-cards">
+      <div class="subject-card">
+        <div class="subject-info">
+          <h3>Science</h3>
+          <div class="progress-bar">
+            <div class="progress-fill"></div>
+          </div>
+        </div>
+        <div class="subject-icon">
+          <img src="assets/icons/science icon.png" alt="Science">
+        </div>
+      </div>
+      
+      <div class="subject-card">
+        <div class="subject-info">
+          <h3>Maths</h3>
+          <div class="progress-bar">
+            <div class="progress-fill"></div>
+          </div>
+        </div>
+        <div class="subject-icon">
+          <img src="assets/icons/math icon.png" alt="Maths">
+        </div>
+      </div>
+      
+      <div class="subject-card">
+        <div class="subject-info">
+          <h3>Social</h3>
+          <div class="progress-bar">
+            <div class="progress-fill"></div>
+          </div>
+        </div>
+        <div class="subject-icon">
+          <img src="assets/icons/social icon.png" alt="Social">
+        </div>
+      </div>
+      
+      <div class="subject-card">
+        <div class="subject-info">
+          <h3>English</h3>
+          <div class="progress-bar">
+            <div class="progress-fill"></div>
+          </div>
+        </div>
+        <div class="subject-icon">
+          <img src="assets/icons/english icon.png" alt="English">
+        </div>
+      </div>
+      
+      <div class="subject-card">
+        <div class="subject-info">
+          <h3>Hindi</h3>
+          <div class="progress-bar">
+            <div class="progress-fill"></div>
+          </div>
+        </div>
+        <div class="subject-icon">
+          <img src="assets/icons/hindi icon.png" alt="Hindi">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Center Section -->
+  <div class="center-section">
+    <!-- Motivational Quote -->
+    <div class="quote-section">
+      <div class="quote-text">All our dreams can come true, if we have the courage to pursue them.</div>
+    </div>
+    
+    <!-- Module Grid -->
+    <div class="module-grid">
+      <a href="timetable.html" class="module-card">
+        <img src="assets/icons/time table.png" alt="Time Table">
+        <h3>Time Table</h3>
+      </a>
+      <a href="schedule.html" class="module-card">
+        <img src="assets/icons/calendar.png" alt="Calendar">
+        <h3>Schools Schedule</h3>
+      </a>
+      <a href="classgroup.html" class="module-card">
+        <img src="assets/icons/chat icon.png" alt="Chat">
+        <h3>Class Group</h3>
+      </a>
+      <a href="quiz.html" class="module-card">
+        <img src="assets/icons/quiz icon.png" alt="Quiz">
+        <h3>Quiz</h3>
+      </a>
+      <a href="learn.html" class="module-card">
+        <img src="assets/icons/learn teach icon.png" alt="Study">
+        <h3>Learn</h3>
+      </a>
+      <a href="rewards.html" class="module-card">
+        <img src="assets/icons/rewards icon.png" alt="Rewards">
+        <h3>Rewards</h3>
+      </a>
+    </div>
+  </div>
+
+  <!-- Right Sidebar - Leaderboard -->
+  <div class="right-sidebar">
+    <div class="leaderboard">
+      <h3>Leader Board</h3>
+      <div class="rank-1">
+        <div class="rank-badge">1</div>
+        <span class="rank-name">XXXXXXXXXXXXXXXXXXX</span>
+      </div>
+      <div class="rank-list">
+        <div class="rank-item">
+          <div class="rank-dot"></div>
+          <span>XXXXXXXXXXXXXXXXXXX</span>
+        </div>
+        <div class="rank-item">
+          <div class="rank-dot"></div>
+          <span>XXXXXXXXXXXXXXXXXXX</span>
+        </div>
+        <div class="rank-item">
+          <div class="rank-dot"></div>
+          <span>XXXXXXXXXXXXXXXXXXX</span>
+        </div>
+        <div class="rank-item">
+          <div class="rank-dot"></div>
+          <span>XXXXXXXXXXXXXXXXXXX</span>
+        </div>
+        <div class="rank-item">
+          <div class="rank-dot"></div>
+          <span>XXXXXXXXXXXXXXXXXXX</span>
+        </div>
+        <div class="rank-item">
+          <div class="rank-dot"></div>
+          <span>XXXXXXXXXXXXXXXXXXX</span>
+        </div>
+        <div class="rank-item">
+          <div class="rank-dot"></div>
+          <span>XXXXXXXXXXXXXXXXXXX</span>
+        </div>
+        <div class="rank-item">
+          <div class="rank-dot"></div>
+          <span>XXXXXXXXXXXXXXXXXXX</span>
+        </div>
+        <div class="rank-item">
+          <div class="rank-dot"></div>
+          <span>XXXXXXXXXXXXXXXXXXX</span>
+        </div>
+        <div class="rank-item">
+          <div class="rank-dot"></div>
+          <span>XXXXXXXXXXXXXXXXXXX</span>
+        </div>
+      </div>
+      <a href="leaderboard.html" class="more-details">More Details</a>
+    </div>
+  </div>
+</div>
+
+<!-- Bottom Section - Assessments -->
+<div class="bottom-section">
+  <div class="progress-container">
+    <div class="assessment-buttons">
+      <button class="assessment-btn fa" data-progress="16.67">FA 1</button>
+      <button class="assessment-btn fa" data-progress="33.33">FA 2</button>
+      <button class="assessment-btn sa" data-progress="50">SA 1</button>
+      <button class="assessment-btn fa" data-progress="66.67">FA 3</button>
+      <button class="assessment-btn fa" data-progress="83.33">FA 4</button>
+      <button class="assessment-btn sa" data-progress="100">SA 2</button>
+    </div>
+    <div class="progress-bar-large">
+      <div class="progress-fill-large"></div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script>
+  // Theme toggle functionality
+  function toggleTheme() {
+    const body = document.body;
+    const themeIcon = document.querySelector('.theme-icon');
+    
+    if (body.classList.contains('light-theme')) {
+      body.classList.remove('light-theme');
+      themeIcon.textContent = '🌙';
+      localStorage.setItem('theme', 'dark');
+    } else {
+      body.classList.add('light-theme');
+      themeIcon.textContent = '☀️';
+      localStorage.setItem('theme', 'light');
+    }
+  }
+
+  // Load saved theme
+  function loadTheme() {
+    const savedTheme = localStorage.getItem('theme');
+    const themeIcon = document.querySelector('.theme-icon');
+    
+    if (savedTheme === 'light') {
+      document.body.classList.add('light-theme');
+      themeIcon.textContent = '☀️';
+    } else {
+      themeIcon.textContent = '🌙';
+    }
+  }
+
+  // Date and time functions
+  function formatDate(date) {
+    const day = String(date.getDate()).padStart(2, '0');
+    const month = String(date.getMonth() + 1).padStart(2, '0');
+    const year = date.getFullYear();
+    return `${day}/${month}/${year}`;
+  }
+
+  function formatTime(date) {
+    return date.toLocaleTimeString(undefined, {
+      hour: '2-digit', minute: '2-digit', second: '2-digit'
+    });
+  }
+
+  function updateDateTime() {
+    const now = new Date();
+    document.getElementById('datetime').textContent =
+      `${formatDate(now)} | ${formatTime(now)}`;
+  }
+
+  // Initialize everything when page loads
+  document.addEventListener('DOMContentLoaded', function() {
+    loadTheme();
+    updateDateTime();
+    setInterval(updateDateTime, 1000);
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Books | StudyHub Store</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to right, #f6d365, #fda085);
+      color: #333;
+    }
+
+    header {
+      background: rgba(0, 0, 0, 0.7);
+      color: white;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      backdrop-filter: blur(10px);
+    }
+
+    header h1 {
+      font-size: 1.5rem;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      margin-left: 1.5rem;
+      font-weight: 500;
+    }
+
+    .container {
+      padding: 2rem;
+    }
+
+    .title {
+      text-align: center;
+      font-size: 2.5rem;
+      font-weight: 600;
+      margin-bottom: 2rem;
+      color: #333;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+
+    .product-card {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 1rem;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .product-image {
+      width: 100%;
+      height: 200px;
+      object-fit: contain;
+      margin-bottom: 1rem;
+    }
+
+    .product-title {
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+
+    .product-desc {
+      font-size: 0.9rem;
+      color: #555;
+      margin-bottom: 0.5rem;
+    }
+
+    .product-price {
+      font-size: 1.1rem;
+      font-weight: bold;
+      color: #e67e22;
+      margin-bottom: 1rem;
+    }
+
+    .product-actions button {
+      padding: 0.5rem 1rem;
+      border: none;
+      border-radius: 0.5rem;
+      background: #e67e22;
+      color: white;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .product-actions button:hover {
+      background: #d35400;
+    }
+
+    .filter-search {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      margin-bottom: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .filter-search input,
+    .filter-search select {
+      padding: 0.5rem 1rem;
+      border-radius: 0.5rem;
+      border: 1px solid #ccc;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>📚 StudyHub Bookstore</h1>
+    <nav class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+      <a href="#">Cart 🛒</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h2 class="title">Featured Books</h2>
+
+    <div class="filter-search">
+      <input type="text" placeholder="Search books...">
+      <select>
+        <option value="all">All Categories</option>
+        <option value="hindi">Hindi Guide</option>
+        <option value="science">Science</option>
+        <option value="social">Social Science</option>
+        <option value="novels">Novels</option>
+      </select>
+    </div>
+
+    <div class="products">
+      <div class="product-card">
+        <img src="https://via.placeholder.com/200x200?text=Mission+Pariksha" alt="Mission Pariksha" class="product-image">
+        <h3 class="product-title">Mission Pariksha</h3>
+        <p class="product-desc">A complete Class 10 Social Science guide for Karnataka board.</p>
+        <p class="product-price">₹120</p>
+        <div class="product-actions">
+          <button>Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="https://via.placeholder.com/200x200?text=Hindi+Notes" alt="Third Language Hindi" class="product-image">
+        <h3 class="product-title">Third Language Hindi</h3>
+        <p class="product-desc">Concise notes for third language Hindi for Class 10 students.</p>
+        <p class="product-price">₹99</p>
+        <div class="product-actions">
+          <button>Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="https://via.placeholder.com/200x200?text=Neeraj+Story" alt="Stock Market Novel" class="product-image">
+        <h3 class="product-title">Neeraj: The Stock Market Story</h3>
+        <p class="product-desc">A novel based on a young boy's obsession with the stock market.</p>
+        <p class="product-price">₹150</p>
+        <div class="product-actions">
+          <button>Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="https://via.placeholder.com/200x200?text=Guardian+Forest" alt="Guardian of the Forest" class="product-image">
+        <h3 class="product-title">Guardian of the Forest</h3>
+        <p class="product-desc">A children's novel with an adventurous twist set in magical woods.</p>
+        <p class="product-price">₹130</p>
+        <div class="product-actions">
+          <button>Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
